@@ -244,6 +244,7 @@ exclude:
   - readme_preview/
   - requirements.txt
   - test/
+  - assets/video/tutorial_al_folio.mp4 # al-folio setup video, only linked from docs/
   - gems/
   - migrations/
   - vendor
